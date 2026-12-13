@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+syncschedule.db
+frontend/node_modules/
+frontend/dist/
+.env
