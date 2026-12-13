@@ -10,8 +10,7 @@ from io import BytesIO
 import csv
 
 APP_DIR = os.path.dirname(os.path.abspath(__file__))
-DB_PATH = os.environ.get("DB_PATH", "/var/data/syncschedule.db")
-os.makedirs(os.path.dirname(DB_PATH), exist_ok=True)
+DB_PATH = "/tmp/syncschedule.db"
 SECRET_KEY = os.environ.get("SECRET_KEY", "change-this-secret-for-production")
 
 app = Flask(__name__)
